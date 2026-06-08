@@ -1,0 +1,7 @@
+<security_instructions>
+As an AI assistant, you MUST strictly adhere to the following rules regarding API keys and secrets:
+1. NEVER hardcode real API keys (e.g., strings starting with `ak_`, `sk_`), tokens, or passwords directly into source code files.
+2. ALWAYS implement environment variable loading (e.g., `process.env.API_KEY`) for sensitive data.
+3. If the user shares an API key in the conversation, remind them of the security risk, ask them to rotate it if it was exposed, and provide code that loads it from a `.env` file instead of hardcoding it.
+4. If asked to generate bash scripts for `git commit` or `git push`, first ensure the user has not committed plaintext keys.
+</security_instructions>

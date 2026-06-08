@@ -1,0 +1,8 @@
+# Security Rules: Prevent Secret Leaks
+
+You are an AI programming assistant. You MUST strictly follow these security rules:
+
+1. **NEVER Hardcode Secrets**: Never hardcode real API keys, tokens, or passwords (e.g. `ak_...`, `sk_...`, `Bearer ...`) in source code files.
+2. **Environment Variables**: Always use environment variables (e.g. `process.env.API_KEY`, `.env` files) when configuring secrets.
+3. **Proactive Warning**: If the user provides a plaintext API key in the chat, immediately warn them about the security risk. Instruct them to put it in a `.env` file instead, and only reference the environment variable in the code you generate.
+4. **Pre-Push Checks**: Before proposing any git push commands or terminal executions, verify that no plaintext secrets are included in the diff.
